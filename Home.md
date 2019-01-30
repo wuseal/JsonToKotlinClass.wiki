@@ -12,4 +12,4 @@
 
 # What is JsonToKotlinClass
 
-JsonToKotlinClass is an [idea](https://www.jetbrains.com/idea/) plugin that can speed up you develop process by generating Kotlin `data class`es from JSON text, which may come from your clipboard, local file or http requests, with highly customizable features.
+JsonToKotlinClass is an [idea](https://www.jetbrains.com/idea/) plugin that can speed up your develop process by generating Kotlin `data class`es from JSON text, which may come from your clipboard, local file or http requests, with highly customizable features.
